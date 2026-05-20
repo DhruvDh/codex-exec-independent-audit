@@ -1,0 +1,6 @@
+.DS_Store
+.codex/
+.agents/
+*.log
+*.tmp
+*.swp

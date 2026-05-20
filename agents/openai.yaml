@@ -1,0 +1,7 @@
+interface:
+  display_name: "Codex Exec Independent Audit"
+  short_description: "Run final isolated Codex audits"
+  default_prompt: "Use $codex-exec-independent-audit to run an independent final audit of the completed change."
+
+policy:
+  allow_implicit_invocation: true
