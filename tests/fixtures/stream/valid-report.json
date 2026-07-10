@@ -1,0 +1,19 @@
+{
+  "schema_version": "2.0",
+  "recommendation": "ACCEPT",
+  "summary": "The fake critic found no material objection.",
+  "target": {
+    "requested": "artifact-set:fixture",
+    "observed": "artifact-set:fixture",
+    "verified": true
+  },
+  "intention_assessment": {
+    "judgment": "Coherent for the fixture.",
+    "grounds": "The fixture declares one bounded stream-contract intention."
+  },
+  "dimensions_assessment": [],
+  "strengths_to_preserve": [],
+  "material_findings": [],
+  "checks_performed": [],
+  "limitations": []
+}

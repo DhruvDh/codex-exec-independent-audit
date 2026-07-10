@@ -1,0 +1,204 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/codex-independent-critique/review-report-2.0.schema.json",
+  "title": "Codex Independent Critique Report",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "2.0"
+    },
+    "recommendation": {
+      "type": "string",
+      "enum": [
+        "ACCEPT",
+        "ACCEPT_WITH_RESERVATIONS",
+        "REVISE",
+        "DISCARD",
+        "UNABLE_TO_JUDGE"
+      ]
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "target": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "requested": {
+          "type": "string",
+          "minLength": 1
+        },
+        "observed": {
+          "type": "string",
+          "minLength": 1
+        },
+        "verified": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "requested",
+        "observed",
+        "verified"
+      ]
+    },
+    "intention_assessment": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "judgment": {
+          "type": "string",
+          "minLength": 1
+        },
+        "grounds": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "judgment",
+        "grounds"
+      ]
+    },
+    "dimensions_assessment": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "dimension": {
+            "type": "string",
+            "minLength": 1
+          },
+          "assessment": {
+            "type": "string",
+            "minLength": 1
+          },
+          "grounds": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "dimension",
+          "assessment",
+          "grounds"
+        ]
+      }
+    },
+    "strengths_to_preserve": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "strength": {
+            "type": "string",
+            "minLength": 1
+          },
+          "grounds": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "strength",
+          "grounds"
+        ]
+      }
+    },
+    "material_findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "severity": {
+            "type": "string",
+            "enum": [
+              "blocking",
+              "material",
+              "note"
+            ]
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "grounds": {
+            "type": "string",
+            "minLength": 1
+          },
+          "consequence": {
+            "type": "string",
+            "minLength": 1
+          },
+          "suggested_response": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "severity",
+          "title",
+          "grounds",
+          "consequence",
+          "suggested_response"
+        ]
+      }
+    },
+    "checks_performed": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "action": {
+            "type": "string",
+            "minLength": 1
+          },
+          "result": {
+            "type": "string",
+            "minLength": 1
+          },
+          "grounds": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "action",
+          "result",
+          "grounds"
+        ]
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "recommendation",
+    "summary",
+    "target",
+    "intention_assessment",
+    "dimensions_assessment",
+    "strengths_to_preserve",
+    "material_findings",
+    "checks_performed",
+    "limitations"
+  ]
+}
