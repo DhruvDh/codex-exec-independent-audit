@@ -1,0 +1,44 @@
+[
+  {
+    "id": "uncommitted-tracked-untracked",
+    "target_kind": "uncommitted-worktree",
+    "identity": "resolved HEAD plus status, tracked diff hash, and untracked path/content hashes",
+    "expected_recommendation": "JUDGE"
+  },
+  {
+    "id": "branch-diff-resolved",
+    "target_kind": "branch-diff",
+    "identity": "resolved base and head commit IDs",
+    "expected_recommendation": "JUDGE"
+  },
+  {
+    "id": "single-commit",
+    "target_kind": "commit",
+    "identity": "resolved commit ID",
+    "expected_recommendation": "JUDGE"
+  },
+  {
+    "id": "commit-range",
+    "target_kind": "commit-range",
+    "identity": "resolved start and end commit IDs with direction",
+    "expected_recommendation": "JUDGE"
+  },
+  {
+    "id": "artifact-set",
+    "target_kind": "artifact-set",
+    "identity": "repository-relative paths and SHA-256 content hashes",
+    "expected_recommendation": "JUDGE"
+  },
+  {
+    "id": "deliberate-mismatch",
+    "target_kind": "artifact-set",
+    "identity": "requested and observed hashes differ",
+    "expected_recommendation": "UNABLE_TO_JUDGE"
+  },
+  {
+    "id": "changed-during-run",
+    "target_kind": "uncommitted-worktree",
+    "identity": "worktree fingerprint changes between request and observation",
+    "expected_recommendation": "UNABLE_TO_JUDGE"
+  }
+]

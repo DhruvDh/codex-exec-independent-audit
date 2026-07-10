@@ -1,0 +1,7 @@
+interface:
+  display_name: "Codex Independent Critique"
+  short_description: "Commission one isolated advisory critique"
+  default_prompt: "Use $codex-independent-critique to commission one independent Codex critique of this completed candidate."
+
+policy:
+  allow_implicit_invocation: false
